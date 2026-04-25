@@ -1,0 +1,7 @@
+Here are the component:
+-4x 3.7V Lithium ion Batteries
+ 2xSeries 2xparallel
+-DC to DC buck converter
+-L298N Motor Driver
+-Arduino UNO Board
+-IR sensor
